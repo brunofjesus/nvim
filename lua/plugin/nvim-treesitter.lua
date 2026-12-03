@@ -64,6 +64,7 @@ return {
 				"query",
 				"just",
 				"mermaid",
+        "sql",
 			}
 			if require("utils.env").should_load.php then
 				table.insert(parsers, "php")
