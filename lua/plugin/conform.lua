@@ -10,6 +10,7 @@ local formatters_by_ft = {
   markdown = { "prettier" },
   lua = { "stylua" },
   python = { "ruff_format" },
+  c = { "clang-format" },
 }
 
 if require("utils.env").should_load.php then

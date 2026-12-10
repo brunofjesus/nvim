@@ -38,6 +38,10 @@ local ensure_installed = {
   "gotests",
   "delve",
   "golangci-lint",
+  -- C tools
+  "clangd",
+  "clang-format",
+  "codelldb",
   -- diagrams
   "mmdc",
 }

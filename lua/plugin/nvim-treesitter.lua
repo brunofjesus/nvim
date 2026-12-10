@@ -59,6 +59,9 @@ return {
 				"proto",
         -- python
         "python",
+				-- C
+				"c",
+				"make",
 				-- other
 				"gitignore",
 				"query",
