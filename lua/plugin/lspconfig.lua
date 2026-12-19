@@ -158,6 +158,20 @@ return {
       },
     })
 
+    -- configure C (clang-tidy diagnostics come from clangd)
+    vim.lsp.config("clangd", {
+      filetypes = { "c" },
+      cmd = {
+        "clangd",
+        "--background-index",
+        "--clang-tidy",
+        "--header-insertion=iwyu",
+        "--completion-style=detailed",
+        "--function-arg-placeholders",
+        "--fallback-style=llvm",
+      },
+    })
+
     -- prefer composer.json over .git so each package in a monorepo is its own workspace
     vim.lsp.config("intelephense", {
       root_markers = { "composer.json", ".git" },
@@ -190,6 +204,8 @@ return {
       -- golang
       "gopls",
       "templ",
+      -- c
+      "clangd",
       -- infra
       "dockerls",
       "helm_ls",

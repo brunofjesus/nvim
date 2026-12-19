@@ -42,3 +42,11 @@ if not env.flags.in_zellij then
   keymap.set("n", "<C-w>k", "<nop>")
   keymap.set("n", "<C-w>l", "<nop>")
 end
+
+local function multicursors_clear_all()
+  vim.api.nvim_buf_clear_namespace(0, vim.api.nvim_create_namespace 'nvim.multicursor', 0, -1)
+end
+
+vim.keymap.set('n', '<leader>qq', multicursors_clear_all, {
+  desc = 'clear all (multi)cursors',
+})

@@ -1,6 +1,9 @@
 -- disable Go ftplugin's ]] [[ mappings so snacks word-jump works
 vim.g.no_go_maps = 1
 
+-- treat .h files as C instead of C++
+vim.g.c_syntax_for_h = 1
+
 local ft = vim.filetype -- for conciseness
 
 ft.add {
